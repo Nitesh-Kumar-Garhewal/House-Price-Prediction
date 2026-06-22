@@ -1,10 +1,18 @@
-# House Price Prediction ML Project
-
-## Overview
+# 🏠 House Price Prediction
 
 Machine Learning project that predicts house prices using a Random Forest Regression model.
 
-## Tech Stack
+
+## 🚀 Features
+
+- Data preprocessing and cleaning
+- Missing value handling
+- Feature engineering
+- Random Forest Regression model
+- Streamlit web application for real-time predictions
+
+
+## 🛠 Tech Stack
 
 - Python
 - Pandas
@@ -13,36 +21,72 @@ Machine Learning project that predicts house prices using a Random Forest Regres
 - Streamlit
 - Matplotlib
 - Seaborn
+- Joblib
 
-## Workflow
 
-1. Data Collection
-2. Data Cleaning
-3. Feature Processing
-4. Model Training
-5. Model Evaluation
-6. Deployment using Streamlit
+## 🔄 Workflow
 
-## Model
+Dataset Collection  
+↓  
+Data Cleaning & Preprocessing  
+↓  
+Feature Engineering  
+↓  
+Model Training  
+↓  
+Random Forest Regressor  
+↓  
+Model Evaluation  
+↓  
+Streamlit Deployment
 
-Algorithm:
+## 📊 Model Performance
 
-Random Forest Regressor
+- **Model:** Random Forest Regressor
+- **Evaluation Metric:** Mean Absolute Error (MAE)
+- **Score:** ≈ 17,574
 
-Evaluation:
 
-Mean Absolute Error ≈ 17,574
+## 📂 Project Structure
 
-## Run Project
+```text
+House-Price-Predictions/
+│
+├── data/
+│   ├── train.csv
+│   └── test.csv
+│
+├── models/
+│   └── house_price_model.pkl
+│
+├── notebooks/
+│   └── house_price_prediction.ipynb
+│
+├── app.py
+│
+├── requirements.txt
+│
+├── README.md
+│
+└── .gitignore
+```
 
-Install dependencies:
 
+## ▶️ Run Project
+
+### Install Dependencies
+
+```bash
 pip install -r requirements.txt
+```
 
-Run:
+### Run Application
 
+```bash
 streamlit run app.py
+```
 
-## Output
 
-Predicts estimated house price based on user input.
+## 🎯 Output
+
+Predicts the estimated house price based on the input features provided by the user.
